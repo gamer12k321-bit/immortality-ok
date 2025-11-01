@@ -1,0 +1,13 @@
+-- Immortality Script
+-- Put this in StarterCharacterScripts (so it runs for your player when you spawn)
+
+local character = script.Parent
+local humanoid = character:WaitForChild("Humanoid")
+
+-- Make the humanoid unkillable
+humanoid.MaxHealth = math.huge
+humanoid.Health = math.huge
+humanoid:SetStateEnabled(Enum.HumanoidStateType.Dead, false)
+humanoid.BreakJointsOnDeath = false
+
+  print("Immortality active: You cannot die.")
